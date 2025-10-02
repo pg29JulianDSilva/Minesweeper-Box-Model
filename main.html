@@ -1,0 +1,77 @@
+<!DOCTYPEHTML>
+<html>
+<!--Info for the head-->
+<head>
+    <title>Minesweeper - BLIND GOLD MINES ESCAPE</title>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="Assets/Mine(S).png">
+</head>
+<!--Start the body-->
+<body>
+    <!--Heather and title-->
+    <header>
+        <h1>Minesweeper - BLIND GOLD MINES ESCAPE</h1>
+        <img src="Assets/Mine(S).png">
+    </header>
+    <main>
+        <!--First section: Actual game-->
+        <section id="GameArea">
+            <section id="difficulties">
+                <!--DISCLAIMER:This part needs JavaScript in order to work with the flow,
+                there are more buttons, but there aren't codded yet because is part of the Minesweeper assignment-->
+                <li class="difi"><button id="Eb">Easy</button></li>
+                <li class="difi"><button id="Mb">Medium</button></li>
+                <li class="difi"><button id="Hb">Hard</button></li>
+            </section>
+            <!--Here there is the space for the game, which is divided by difficulties, giving a different section by difficulty-->
+            <div id="ActualGame">
+                <div id="Mgame" class="Game">
+                    <div class="bar">
+                        <h2 class="Flags">010</h2>
+                        <button class="ReStart"><img class="Happy" src="Assets/faceH.png" /><img class="Dead" src="Assets/faceD.png" /></button>
+                        <time datetime="00:00" class="Timer">00:00</time>
+                    </div>
+                    <div class="MCave Cave"></div>
+                </div>
+                <div id="Egame" class="Game">
+                    <div class="bar">
+                        <h2 class="Flags">010</h2>
+                        <button class="ReStart"><img class="Happy" src="Assets/faceH.png" /><img class="Dead" src="Assets/faceD.png" /></button>
+                        <h2 class="Timer">00:00</h2>
+                    </div>
+                    <div class="ECave Cave"></div>
+                </div>
+                <div id="Hgame" class="Game">
+                    <div class="bar">
+                        <h2 class="Flags">010</h2>
+                        <button class="ReStart"><img class="Happy" src="Assets/faceH.png" /><img class="Dead" src="Assets/faceD.png" /></button>
+                        <h2 class="Timer">00:00</h2>
+                    </div>
+                    <div class="HCave Cave"></div>
+                </div>
+            </div>
+        </section>
+        <!--Second section: Ranks-->
+        <article id="TopRank">
+            <h3>Rank Top Players</h3>
+            <section id="Ranks">
+                <h4>Name</h4>
+                <h4>Time</h4>
+            </section>
+            <section id="players">
+                <li class="Top"><p class="Name">Pepito Perez</p><p class="Time"> 0:05</p></li>
+                <li class="Top"><p class="Name">Pepito Perez</p><p class="Time"> 0:05</p></li>
+                <li class="Top"><p class="Name">Pepito Perez</p><p class="Time"> 0:05</p></li>
+                <li class="Top"><p class="Name">Pepito Perez</p><p class="Time"> 0:05</p></li>
+                <li class="Top"><p class="Name">Pepito Perez</p><p class="Time"> 0:05</p></li>
+            </section>
+        </article>
+    </main>
+    <!--Footer and end-->
+    <footer>
+        <p>&copy; All copyrights of this Minesweeper reserved, Julian D. Silva in collab with VFS.</p>
+    </footer>
+    <script src="Script.Js"></script>
+</body>
+</html>
